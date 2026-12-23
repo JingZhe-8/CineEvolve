@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cineevolve"
+version = "0.1.0a2"
+description = "CineEvolve iterative storyboard inference"
+readme = "README.md"
+authors = [{name = "The CineEvolve Authors"}]
+license = {file = "LICENSE"}
+requires-python = ">=3.10"
+dependencies = ["Pillow>=10"]
+classifiers = ["Development Status :: 3 - Alpha", "Programming Language :: Python :: 3"]
+
+[project.optional-dependencies]
+test = ["pytest>=8", "setuptools>=68,<81", "wheel"]
+
+[project.scripts]
+cineevolve-infer = "cineevolve.inference.cli:main"
+
+[tool.setuptools]
+license-files = ["LICENSE", "NOTICE", "LICENSE-APACHE-2.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"cineevolve.prompts" = ["prompt_sets/final/components/*.json", "prompt_sets/final/components/*/*.txt"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

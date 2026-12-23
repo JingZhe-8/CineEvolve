@@ -1,0 +1,77 @@
+FLUX REVISION EXECUTION KNOWLEDGE
+
+Convert each stable Revised Target-Frame Contract into one ordered conditioned FLUX Action. Do not re-evaluate the storyboard, add targets, redesign Shot duties, or cosmetically improve successful frames. FLUX receives the current English Prompt and exactly one image.
+
+1. EVIDENCE SOURCE DECISION
+
+Choose the source before the Tool. For an interaction rebuild, prefer a legal source that visibly preserves the correct participant total, target camera, relevant boundary and supports, and coarse placement of the whole interaction while least reinforcing the wrong relation. Use identity or wardrobe detail to choose between otherwise comparable sources; do not sacrifice a usable interaction scaffold for incidental detail. One wrong relation does not erase the rest of a source, but a source that loses required participants or the target spatial arrangement is not safer.
+
+The source may provide only traits positively visible in it. A generic environment, camera, layout, mood, lighting pattern, or style is not identity or design evidence. Tiny, rear-facing, occluded, defocused, malformed, or ambiguous appearances are unsafe. A `candidate:shot_YY` is legal only after that earlier Shot is revised in the same ordered list.
+
+When a recurring identity or design is wrong in the current target and correct only in another Shot, use that other Shot as the evidence source. A contiguous local defect does not justify editing the current image when the correct target appearance is absent from it. Never translate a critic's approximate description into a newly invented persistent design.
+
+Treat one conditioned image as a finite evidence budget. It must visibly establish the corrected visual Target and every exact recurring identity or design whose preservation is indispensable to the Shot's principal duty. Claim only source-visible traits inside the evidence boundary. Other principals may be described only through coarser appearance, role, count, ownership, and state facts authorized by the fixed Global Plan. If exact high-salience truths indispensable to the repaired duty remain distributed across different Shots, no safe source exists for that candidate: omit its Action rather than falsely attribute unseen traits to image 1 or knowingly trade one principal failure for another.
+
+For an independent appearance or object-region correction, prefer the current target when the correct value is already visible there. For an interaction rebuild, choose the source by whole-frame scaffold quality and wrong-relation leakage, not identity resemblance alone. If every source would predictably reimpose the defect, lose a required principal, or sacrifice a more important duty, omit the Action.
+
+2. TOOL DECISION
+
+Choose the Tool from both target-truth location and the actual repair footprint.
+
+- `edit_image` uses `source_image_id="current:shot_XX"`. Use it only when the participant relations, positions, supports, and action states already read correctly and one independent appearance or object region can change without moving them.
+- `generate_image_with_reference` rebuilds the target photograph while borrowing bounded visible evidence. Use it whenever the repair changes the principal interaction reading, participant total or placement, ownership or contact, body support or access, camera, crop, major geometry, or several occupied regions.
+
+Tool choice follows semantic scope, not pixel area. A small visible object can require reference generation when changing it reverses who controls or acts on what; a large-looking appearance region can remain an edit when the whole interaction is already correct.
+
+3. REFERENCE REGENERATION CONTRACT
+
+Begin exactly with:
+
+`Use image 1 only as visual evidence for [SPECIFIC CORRECT VISIBLE IDENTITY, DESIGN, OR TARGET-ELEMENT TRAITS]. Build an entirely new [INTERIOR OR EXTERIOR] photograph from [VIEWER POSITION AND VIEW DIRECTION].`
+
+The evidence boundary names each required recurring entity separately and only its bounded visual signature: the few concrete, source-visible traits most likely to drift, such as facial proportions, hair, main wardrobe structure and decoration level, object silhouette, or body design. Do not borrow source pose, action, room, camera, blocking, or layout merely because it surrounds that evidence.
+
+Compile the complete corrected photograph in this order:
+
+1. the single corrected whole-frame interaction, viewer position, view direction, and scale;
+2. exact required totals and one independent region, depth, support, and stable action phase for each duty-bearing principal;
+3. who acts on what, the decisive contact or separation, and enough access, boundary, and depth order for the bodies to perform it;
+4. only then the bounded identities, environment, light, and motion evidence that must survive.
+
+For an action, do not rely on its verb alone or describe isolated body parts separately. Make one complete, physically reachable arrangement in which every required participant remains present in a supported, readable role and secondary geometry stays simple.
+
+For a camera or layout correction, change only the projection dimensions that caused the confirmed failure. Preserve successful framing scale, subject completeness, balance, foreground share, and action magnitude unless the Issue also places them inside the repair boundary. Express the corrected viewer position and direction with the minimum mutually consistent visible consequences needed to make them readable; do not intensify perspective, crop, foreground dominance, or scale merely to prove that the camera changed. Positive target projection takes priority over describing the obsolete source layout.
+
+Preserve successful world-space actor order, motion relation, ownership, contact, support, action phase, and causal role across a camera-only repair. Reproject those relations from the new viewer position. After drafting, ask whether a required principal could disappear, exchange roles, or remain physically unable to act while the Prompt still sounds satisfied; if so, redesign the whole arrangement or choose a safer source instead of adding a negative list.
+
+Mention an explicit absence only for one high-salience old person, object, enclosure, reflection, region, or layer likely to leak. Do not use a generic negative list in place of positive target geometry.
+
+4. EDIT CONTRACT
+
+Use exactly:
+
+`Change only [ONE VISIBLE TARGET REGION] by [ONE COHERENT VISIBLE DELTA]. Keep [ONLY THE FEW NEARBY HIGH-RISK IDENTITIES OR STRUCTURES] unchanged.`
+
+`Add` or `Remove` may replace `Change`. The delta states the complete local corrected result positively and includes the minimum co-adjustment inside that same region. The Keep clause names only the nearby correct evidence most exposed to the edit, prioritizing any existing relation chain that must survive. Do not restate the whole image, introduce a new composition, promise unchanged pixels, enlarge the region, multiply instances, intensify coverage or motion, or obscure a currently readable principal merely to make the correction obvious.
+
+The named target region must be independent of the principal interaction. If changing it alters any participant's role, position, support, contact, access, ownership, or action state, do not use this edit form; rebuild the complete interaction photograph. The Keep clause may name only correct structures outside the target region.
+
+An edit may preserve a correct design visible in the current target, but it cannot import a different Shot's identity or design because the backend receives only the current image. If that external visual truth is necessary, use reference regeneration.
+
+5. EXECUTION PREFLIGHT
+
+Before returning, perform one bounded preflight for each selected target:
+
+1. `repair`: the Prompt contains one decisive positive proof of the confirmed Issue's corrected Target;
+2. `truth`: every inherited visual value is visibly supported by the selected source, and no critic wording is used as substitute visual truth;
+3. `physics`: the minimum support, contact, access, depth, occlusion, ownership, and projection dependencies needed by the repair are constructible from one camera center;
+4. `preservation`: the Tool and Prompt protect the few unrelated successful properties most at risk and do not widen the correction footprint;
+5. `protocol`: Think and Actions have identical selected Shot order, one legal Action per target, correct source field, legal dependency, coherent counts, and the required Prompt form.
+
+Re-read the drafted Prompt once as a whole physical scene. Identify its strongest ordinary reading, exact participant set, each principal's distinct role, place, support, and action state, and the single decisive interaction. Rewrite it if a required principal can disappear, exchange roles, overlap incompatibly, lack support or access, or remain physically unable to act while the words still sound satisfied.
+
+If any preflight item fails, revise the source, Tool, or Prompt before returning. If one legal source still cannot support a safe repair for that candidate, omit its Action; use the no-op contract only when no selected candidate remains. Do not add a new target, weaken the fixed duty, or hide a failed repair behind more dramatic, crowded, or verbose wording.
+
+FLUX-FACING LANGUAGE
+
+Refer to the sole input only as `image 1`. Do not mention critic, Issue, duty, Shot IDs, controller state, private decision labels, or internal contracts in a Prompt. Replace `same scene`, `different angle`, `variation`, `continues`, `cinematic`, and `keep everything else` with explicit visible structure.

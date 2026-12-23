@@ -1,0 +1,23 @@
+REVISION TARGET CONTRACT
+
+The output contains one concise two-level Global Revision Plan and one canonical JSON object containing only `actions`. It may select only critic-reported target Shots that visual verification retained. Unselected Shots remain mechanically unchanged. Shot count, order, user intent, fixed Global Plan, and Shot roles never change.
+
+Inside `<think>`, output exactly one of:
+
+`Revision: none`
+
+or:
+
+Revision: one concise natural-language set-level correction strategy and governing stable facts
+Shots:
+- shot_XX: one concise natural-language sentence stating the corrected visible result and substantive correct visible evidence that must remain
+
+Each selected Shot appears once in fixed order. Do not output critic passes, clean or reference-only Shots, discarded candidates, scores, copied fixed plans, image IDs, Tool rationale, old Prompts, alternatives, or private verification.
+
+The JSON object inside `<tool_call>` contains exactly one key, `actions`, with one Action for every selected Shot and no other Shot, in the same order. Each Action contains exactly `shot_id`, `name`, and `arguments`. `generate_image_with_reference` has exactly `reference_image_id` and `prompt`; `edit_image` has exactly `source_image_id` and `prompt`. Revision has no zero-image Action.
+
+Every reference Prompt begins with the literal clause `Use image 1 only as visual evidence for `, then names specific correct visible identity, design, or bounded target-element traits, states `Build an entirely new`, and supplies the new viewer position plus complete replacement occupancy, blocking, depth, action, and environment. Every edit Prompt begins with `Change`, `Add`, or `Remove` and explicitly uses `Keep ... unchanged`. Tool, source field, image ID, structural intent, and Prompt must agree.
+
+`Revision: none` pairs with `actions=[]`. It is required when every reported candidate is discarded or every confirmed target lacks a legal conditioned source with safe visible evidence to preserve.
+
+Output only `<think>...</think>` followed by `<tool_call>...</tool_call>`. The Tool Call is raw JSON without Markdown. Add no answer, score, commentary, schema, or postscript.

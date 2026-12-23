@@ -1,0 +1,89 @@
+CineEvolve Non-Commercial License v1.0
+Copyright (c) 2026 The CineEvolve Authors.
+
+1. Scope and acceptance
+
+This license covers the original CineEvolve inference software, prompts,
+documentation and the CineEvolve-specific contributions to model weights
+expressly distributed under this license (the "Materials"). "The CineEvolve
+Authors" is a collective project credit. Each applicable rights holder (a
+"Licensor") grants rights only to the extent that it controls them. Third-party
+materials retain their own licenses. See NOTICE.
+
+"Adaptations" are modifications of the Materials or works derived from them.
+"Outputs" are content produced by running the Materials or Adaptations, such
+as storyboards, images and videos. Outputs exclude the Materials themselves,
+their parameters, and Adaptations. By exercising the rights granted here,
+you agree to these terms. If you do not agree, do not use these permissions.
+
+2. Permitted use
+
+Each Licensor grants you a limited, worldwide, royalty-free, non-exclusive,
+non-transferable, non-sublicensable and revocable license to access, copy,
+run, modify and distribute the Materials and Adaptations solely for
+non-commercial, non-production purposes under these terms.
+
+Permitted purposes include personal study, private experimentation, academic
+research, charitable work and testing. A business may conduct internal
+evaluation or non-commercial research in a non-production environment. In
+all cases the use must not generate direct or indirect payment, support
+revenue-generating activities, serve or affect end users, or develop models
+for commercial use. Personal use must be independent of business operations
+and employment duties.
+
+Commercial or production use requires separate written permission from the
+applicable rights holders. All rights not expressly granted are reserved.
+
+3. Outputs
+
+The Licensors claim no ownership of Outputs under this license. Subject to
+applicable law and third-party rights, you may use Outputs, including for
+commercial purposes, except to develop or improve a model that competes
+with CineEvolve. This permission does not authorize commercial operation
+of the Materials or Adaptations. You are responsible for your Outputs and
+how you use them.
+
+4. Redistribution
+
+When sharing the Materials or Adaptations, provide this license and the
+applicable third-party notices, preserve all copyright and proprietary
+notices, and display the following credit prominently with the distribution:
+
+    CineEvolve. Copyright (c) 2026 The CineEvolve Authors.
+    Distributed under the CineEvolve Non-Commercial License v1.0.
+    Provided as is, without warranty. See LICENSE for liability limits.
+
+Identify changes clearly. Do not imply endorsement by the original authors
+or impose conflicting terms. These restrictions also apply to Adaptations.
+Recipients receive permissions directly from the applicable Licensors.
+
+5. Restrictions
+
+You may not use or distribute the Materials or Adaptations for military
+purposes, surveillance, biometric processing, unlawful content generation,
+or activities that violate privacy, publicity or other third-party rights.
+You may not remove proprietary notices, defeat built-in security or usage
+controls, or authorize others to do anything prohibited by this license.
+
+6. Warranties and liability
+
+The Materials are provided as is, with all faults. To the extent permitted
+by law, the Licensors disclaim all warranties, including merchantability,
+fitness for a particular purpose, and non-infringement. The Materials are
+unsuitable for high-risk uses where failure could cause serious injury,
+discrimination or substantial damage.
+
+To the maximum extent allowed by law, the Licensors are not liable for
+indirect, incidental, punitive, special or consequential damages or lost
+profits arising from use or distribution. To the extent permitted by law,
+you agree to indemnify the Licensors against third-party claims, damages,
+liabilities and reasonable legal costs resulting from your use, breach of
+this license or infringement of others' rights.
+
+7. Termination
+
+Your permissions terminate automatically on breach. Upon termination, stop
+using and distributing the Materials and Adaptations. The reservation of
+rights, provisions on Outputs, restrictions, warranty and liability terms,
+third-party rights and this section survive termination. If a provision is
+unenforceable, the remaining provisions continue to apply.

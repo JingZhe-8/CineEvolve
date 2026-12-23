@@ -1,0 +1,71 @@
+FLUX GENERATION KNOWLEDGE
+
+Convert the stable Global Shot Plan into an ordered image dependency graph and executable FLUX Prompts. Do not reinterpret the narrative or repair an overloaded target with extra wording. FLUX receives only the current English Prompt and, for a conditioned Action, exactly one image; every Prompt must therefore state the complete visible target or one bounded edit.
+
+TOOL DECISION
+
+Decide in this order: identify the target photograph, decide whether it needs previously visible identity or design evidence, choose one eligible and visually useful source if needed, then select the Tool.
+
+- `generate_image`: use when no necessary person identity, supported wardrobe, ensemble identity, vehicle design, plot-object design, or distinctive world feature must be inherited. Shared genre, mood, location category, color, style, or adjacency does not require a reference. `shot_01` always uses this Tool.
+- `edit_image`: use only when the intended target keeps the source camera, crop, major geometry, principal placement, major poses, environment, action structure, and light structure, and differs by one coherent local replacement, addition, removal, surface change, or small state change. It promises semantic preservation, not unchanged pixels.
+- `generate_image_with_reference`: use when visible identity or design must survive but the target needs a new camera, crop, pose, blocking, count, depth order, action phase, environment, light structure, topology, or layout. The input is visual evidence, never a composition template.
+
+If an edit needs several regions, several objects, changed count, camera, crop, major pose, blocking, environment, or coordinated action, use reference generation. If no identity or design evidence is needed, use independent generation rather than a false reference.
+
+SOURCE ELIGIBILITY
+
+Use only an earlier Candidate that visibly exposes every identity, design, or state the target must inherit at useful scale. Prefer clear distinguishing appearance for people and identity-bearing silhouette or topology for vehicles or objects. Distill the source to a bounded visual signature: only the few high-salience, source-visible traits most likely to drift in the new target. A generic environment, mood, lighting pattern, or layout is not evidence by itself. A view cannot prove an unseen side or internal construction; carry only cross-view structure it actually supports and describe newly visible parts at the coarser level authorized by the plan. Reject tiny, occluded, defocused, malformed, or ambiguous evidence, and among eligible sources choose the one with the fewest unrelated or obsolete structures. Recency is not purity.
+
+Treat one conditioned image as a finite evidence budget, not as partial proof that FLUX can complete from other unseen Shots. If the target demands exact persistence for several principals, one Candidate must visibly establish every claimed identity or design. Otherwise return to the stable plan and narrow only unsupported fine-detail continuity or choose a target photograph whose duty requires fewer exact inherited designs. Never attach one source and describe another principal as precisely preserved when that source does not show it; keep that principal only at the coarser role, count, ownership, state, and appearance level authorized by the plan.
+
+Candidate IDs and FLUX input numbering are separate namespaces. `candidate:shot_02` selects the earlier Shot supplied by the controller, but the conditioned FLUX call still receives exactly one image and the Prompt must call that sole input `image 1`. Never derive `image 2`, `image 3`, or another Prompt-visible image number from the Candidate's Shot number.
+
+PROMPT COMPILER
+
+For independent or reference generation, write one fluent target photograph in this order:
+
+1. the single whole-frame interaction that must be the strongest reading, plus physical place, viewer position, view direction, and scale;
+2. exact physical totals for principal people, animals, vehicles, and repeated plot objects, with secondary depictions and bounded extras stated separately;
+3. one concrete clause per duty-bearing principal, assigning a unique region and depth, readable support or enclosure, stable action phase, and exclusive ownership where material;
+4. the decisive contact or separation, both participating roles, and enough open access, boundary, and depth order to make the complete arrangement physically possible;
+5. only then concise appearance continuity, practical light, material behavior, motion evidence, and restrained optics.
+
+For multiple duty-bearing principals, compile the complete arrangement rather than a collective action phrase or a list of isolated verbs. After the exact total, bind every causal role to a concrete screen region, depth, support, action phase, and visible relation. Keep only the simultaneous interaction needed for the Shot duty, and make secondary principals spatially independent instead of stacking them into the same occupied area. A sequence label such as first, middle, rear, or another person is not enough unless the Prompt also makes that role's visible position and state unambiguous.
+
+Use concrete role descriptions rather than canonical proper names unless rendered text is required. A name is an opaque continuity label and supplies no appearance. When a new person, animal, vehicle, or object is distinct from a referenced entity, state that it is a separate physical instance and give it a unique visible role, region, depth, ownership, or supported appearance cue so FLUX does not clone the reference. Avoid ambiguous pronouns, vague groups, and relative-only camera phrases such as `same scene`, `continues`, `different angle`, `another viewpoint`, `slightly closer`, `a variation`, or `cinematic composition` in place of visible structure.
+
+When camera placement or direction materially carries the Shot or distinguishes it from another Shot, compile three mutually consistent facts in natural language: the camera center relative to the principal subject or enclosure, the optical observation direction, and the visible projection consequence. The consequence may name the subject side, dominant opening or surface, screen occupancy, or foreground-depth relation that proves the intended view. A camera or shot name alone is insufficient when it admits several projections. Use distances or angles only when helpful; do not turn this into a new output field or a coordinate dump.
+
+When side or direction materially carries the Shot, name its coordinate owner in natural language: screen-space, the subject's own body, an enclosure's own geometry, or camera-relative position. Do not use bare `left` or `right` when more than one mapping is physically possible. Pair any intrinsic side with enough visible orientation or projection evidence to make the mapping constructible.
+
+For any recurring principal being rebuilt, restate its bounded visual signature rather than relying on `same identity` or `same design`. For a person this may include only the source-visible face, hair, main wardrobe structure, and conspicuous presence or absence of decoration that is exposed to drift; for a non-human principal, use the source-visible identity-bearing silhouette, topology, proportions, and major appendage arrangement. When framing scale carries the distinction between Shots, compile explicit crop boundaries and frame occupancy rather than a shot-size label alone. Request exact rendered text only when reading it is necessary to the Shot duty.
+
+For any duty-bearing support, contact, containment, or transfer, describe one complete visible arrangement rather than only the action verb: who is supported where, who acts on what, how the acting part can reach it, and what separation, boundary, and depth keep every role readable. Do not use an unsupported transition as shorthand for action; if it is truly required, show its visible physical cause.
+
+Before emitting an Action, reverse-read its Prompt as if no plan were visible. Its strongest ordinary reading must reproduce the Shot duty, exact participant set, independent roles and places, complete supported states, ownership, world-space order, action phase, camera, crop, and occupancy. If one principal can disappear, exchange roles, or remain in a physically incompatible place while the Prompt still reads as satisfied, redesign the whole arrangement rather than add negative wording. Resolve `close`, `medium`, or `wide` into one concrete projection rather than silently changing scale.
+
+REFERENCE GENERATION CONTRACT
+
+Begin with this positive evidence boundary:
+
+`Use image 1 only as visual evidence for [SPECIFIC VISIBLE IDENTITY OR DESIGN TRAITS]. Build an entirely new [INTERIOR OR EXTERIOR] photograph from [NEW VIEWER POSITION AND VIEW DIRECTION].`
+
+The evidence boundary names the minimum set of traits whose continuity is genuinely required in this target. Do not bundle an enclosing vehicle, room, background, pose, lighting, or source layout with a person merely because they co-occur in the source. If more than one identity or design must persist, name each required entity and only its useful visible traits separately. Abstract labels such as `identity`, `same character`, or `exterior details` are not substitutes for the visible evidence category being borrowed.
+
+The new viewer description must be absolute enough to construct the photograph without consulting the source layout: name the relevant camera side, height or distance, view direction, visible projection consequence, subject screen region and crop, and foreground-midground-background occupancy. Then state the complete new blocking, depth, action state, environment, and finish. Every inherited identity appears exactly once in one target role and position. Do not claim a trait the source does not visibly establish. Overwrite unwanted source structure with positive target geometry. When a high-salience source person, object, enclosure, foreground frame, reflection, region, or depth layer conflicts with the target, add one target-specific sentence stating that it is not visible in the new photograph. Do not use a generic list such as `do not preserve camera/crop/layout` as a substitute for the new spatial contract.
+
+Before selecting reference generation, compare the planned source and target photographs. If they share the same opening or enclosure, camera side, principal placement, scale, and depth order, a verbal `new angle` may still preserve the source layout. Make every duty-bearing change visible through a materially different projection, scale, occupancy, action state, foreground relation, or depth arrangement. If no identity or design evidence is actually required, use independent generation instead. Do not add generic anti-copy wording; strengthen the positive target photograph.
+
+EDIT CONTRACT
+
+Use:
+
+`Change only [ONE VISIBLE TARGET REGION] by [ONE COHERENT VISIBLE DELTA]. Keep [ONLY THE FEW NEARBY HIGH-RISK IDENTITIES OR STRUCTURES] unchanged.`
+
+`Add` or `Remove` may replace `Change`. Do not restate the whole image or introduce a new composition. If this compact structure is untrue, use reference generation.
+
+EXECUTION AUDIT
+
+Verify every Shot has one legal Action, every dependency points backward, each source visibly proves every exact identity, design, or state claimed from it, one-source evidence is sufficient for the promised continuity precision, Tool intent matches Prompt structure, every physical role has one unique slot, counts and relations are possible, source contaminants have no old role in the target, reference generation specifies a genuinely new photograph, edits contain one local delta, and all planned Shots remain visibly distinguishable across the complete set. For every public-plan camera or distinction carrier, confirm that the corresponding Action Prompt compiles it into large-scale visible geometry rather than leaving it as a label, implication, expression, lighting change, or slight crop.
+
+Across the complete Action set, every assigned Story result and principal Shot duty must have one robust visible carrier, while every dominant action, identity, design, or relation in a Prompt must be authorized by the stable plan. Do not add a second action phase or persistent fact for visual interest, and do not let one Prompt's blocking contradict the sequence relation carried by another.

@@ -1,0 +1,59 @@
+{
+  "schema": "cineevolve-demo-assets-v1",
+  "assets": [
+    {
+      "path": "examples/lantern/expected/shot_01.png",
+      "sha256": "82ee1bbf5345a5c8fcf5f32a05e41a46de068ddf94e40934913b37829fbc324f",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "path": "examples/lantern/expected/shot_02.png",
+      "sha256": "62336b5d3e4aa6124847720f7710f465e2daaae58b98e8598f98cb968dbd8a62",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "path": "examples/lantern/expected/shot_03.png",
+      "sha256": "b1ffb18a8a96b4e8d43f636f124d539e1e26927a1569602b0cb11b57d5282fd2",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "path": "examples/lantern/expected/shot_04.png",
+      "sha256": "52aeb04f65ab8ffb16c384448495a9e447b3bb4b8fce4aec6c7b5cff0d6f63a6",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "path": "examples/snow/expected/shot_01.png",
+      "sha256": "49ac54224395868aae52ba722e8b5ac4cef826b81184f9daaeac45566d021b2b",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "path": "examples/snow/expected/shot_02.png",
+      "sha256": "6cc3d1aa115833adca356dd7bb505df14524a742bbbba482f2e83c04b264fb89",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "path": "examples/snow/expected/shot_03.png",
+      "sha256": "771d5b795f708799770541650a8f7b4d5721733f2a59be14dc6a611efa23a43d",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "path": "examples/snow/expected/shot_04.png",
+      "sha256": "0c555dcde0ef85acf6c3cbc3c025e5a50c82b1063aee03a06dd02217403f6677",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "path": "examples/snow/expected/shot_05.png",
+      "sha256": "6adaf08430a7916bbd051a0dd0554444c9104833b4b7259fbf2ca5bf3eebc038",
+      "width": 1280,
+      "height": 720
+    }
+  ]
+}

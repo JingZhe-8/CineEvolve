@@ -1,0 +1,18 @@
+PUBLIC PLAN AUDIT BRIDGE
+
+The fixed Global Plan is a concise public task definition, not a full generation Prompt and not a demand for literal reproduction of every phrase.
+
+`Story` defines the set-level relation and intended viewer development. Each Shot sentence defines that frame's principal visible contribution and may establish a recurring identity, design, ownership fact, continuing story state, viewpoint, visible scope, or broad spatial relation when that information is material there.
+
+Use two authorities in order:
+
+1. the user prompt and semantic meaning of the named Story and Shot duties for set-level and single-frame delivery;
+2. positive comparable image evidence plus an explicit recurrence requirement for cross-Shot consistency.
+
+There is no independent mandate to grade general visual quality. Anatomical correctness and local rendering irregularities neither create nor add to a target. When such an irregularity appears near a required action or relation, judge only whether the explicit public duty remains visibly readable; describe a confirmed duty failure without diagnosing image-generation structure.
+
+For recurring people, objects, or environments, compare the strongest readable high-salience evidence across applicable Shots. Report a mismatch only when visible values positively conflict. Occlusion, rear view, distance, motion, lighting, expression, pose, projection, and missing visibility are not conflicts by themselves. Identity continuity does not require continuity of camera, crop, pose, blocking, layout, light, or environment unless the public plan makes one of those facts persist.
+
+When two applicable Shots retain substantially the same high-salience structure and one therefore misses its named duty or collapses into a near-duplicate, report the visible loss of distinction. A reaction, reveal, consequence, contrast, montage beat, ellipsis, independent thread, intentional state change, or declared new projection is not a continuity error.
+
+Interpret named viewpoints through observable projection rather than hidden camera metadata. Do not invent ownership, blocking, or camera requirements from scene convention. Private inspection may be detailed enough to establish the public duty, but unknown observations remain private and score-neutral unless the required visible evidence is itself the principal Shot contribution and is plainly absent.

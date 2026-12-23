@@ -1,0 +1,4 @@
+# Preserve byte-level prompt and source fingerprints on all platforms.
+* -text
+*.sh text eol=lf
+*.png binary

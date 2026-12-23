@@ -1,0 +1,25 @@
+{
+  "default": "cineevolve-final",
+  "models": [
+    {
+      "id": "cineevolve-final",
+      "display_name": "CineEvolve Final",
+      "checkpoint_manifest": "final.sha256.json",
+      "tree_sha256": "c2296f3f8425e08a3cfb9e51ff9d3c96fa21a0901805bfc9feec276e8f094c8f",
+      "local_directory": "cineevolve-final",
+      "repo_id": "neolith/CineEvolve",
+      "revision": "f18b0bd1438224c8c140baa047a339279ceeef19",
+      "status": "uploaded"
+    },
+    {
+      "id": "flux-klein-9b",
+      "display_name": "FLUX.2-klein-9B",
+      "checkpoint_manifest": "../configs/inference/flux_diffusers_22.sha256.json",
+      "tree_sha256": "c1531955007670769b71f27e2187ecb6dc83e56ef30dcfc1aa3dc52118128d96",
+      "local_directory": "FLUX.2-klein-9B",
+      "repo_id": "black-forest-labs/FLUX.2-klein-9B",
+      "revision": "1498bcb8aaebb230bae82c34b02ecc4087beebac",
+      "status": "gated"
+    }
+  ]
+}

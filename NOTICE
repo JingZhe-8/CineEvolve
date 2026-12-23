@@ -1,0 +1,19 @@
+CineEvolve. Copyright (c) 2026 The CineEvolve Authors.
+Distributed under the CineEvolve Non-Commercial License v1.0.
+Provided as is, without warranty. See LICENSE for liability limits.
+
+Third-party materials
+
+CineEvolve Final is an adaptation of Qwen3-VL-8B-Instruct. The model
+parameters have been modified for CineEvolve. The original Qwen materials
+remain subject to Apache License 2.0, reproduced in LICENSE-APACHE-2.0.
+The CineEvolve license does not limit rights granted directly by upstream
+licenses in the original materials.
+https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct
+
+The source archive contains no model weights. FLUX.2-klein-9B is obtained
+separately. Its terms may also apply to generated content.
+https://huggingface.co/black-forest-labs/FLUX.2-klein-9B
+
+For separate distribution of CineEvolve Final, provide LICENSE, NOTICE and
+LICENSE-APACHE-2.0 alongside the checkpoint. Preserve upstream notices.

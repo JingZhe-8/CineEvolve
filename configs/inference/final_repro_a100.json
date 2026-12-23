@@ -1,0 +1,49 @@
+{
+  "profile": "final-repro-a100",
+  "kind": "documented_execution_profile_not_a_second_cli_config_loader",
+  "inherits_inference_contract": "final.json",
+  "policy_service": {
+    "tensor_parallel_size": 1,
+    "max_num_seqs": 1,
+    "max_model_len": 15360,
+    "dtype": "bfloat16",
+    "enforce_eager": true,
+    "enable_prefix_caching": false,
+    "generation_config": "vllm",
+    "dedicated_service": true
+  },
+  "policy_sampling": {
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "top_k": -1,
+    "per_call_seed": "The CLI uses --seed directly or derives the base seed from --story-id and --seed-key. The native schedule then assigns a seed to each policy call, retry and image action."
+  },
+  "flux_service": {
+    "model": "FLUX.2-klein-9B",
+    "dtype": "bfloat16",
+    "width": 1280,
+    "height": 720,
+    "num_inference_steps": 4,
+    "guidance_scale": 1.0,
+    "cpu_offload": false,
+    "generator_device": "cuda",
+    "single_flight": true,
+    "dedicated_service": true
+  },
+  "validation_environment": {
+    "gpu": "NVIDIA A100-SXM4-40GB",
+    "driver": "535.161.08",
+    "python": "3.11.15",
+    "policy_vllm": "0.12.0",
+    "policy_torch": "2.9.0+cu128",
+    "image_torch": "2.8.0+cu128",
+    "image_diffusers": "0.39.0",
+    "transformers": "4.57.1",
+    "cudnn": 91002
+  },
+  "limits": [
+    "Execution settings alone do not establish reproducibility; compare real fresh runs.",
+    "No claim of identical outputs across arbitrary devices, kernels, versions, concurrency or modified inputs.",
+    "See docs/reproducibility.md for observed verification status and commands."
+  ]
+}

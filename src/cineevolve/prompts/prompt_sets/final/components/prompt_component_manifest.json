@@ -1,0 +1,76 @@
+{
+  "manifest_version": "prompt-component-manifest.v2",
+  "prompt_set_version": "final",
+  "base_prompt_set_version": null,
+  "source_spec": "Runtime prompts for storyboard planning, review, and revision.",
+  "components": {
+    "evaluation/acceptance_decision_knowledge.txt": {
+      "sha256": "a79c661045cb6162b071c8930ba86218cf63fa1ddd8a5f0f45cccb4fc5905e6b",
+      "bytes": 3256
+    },
+    "evaluation/public_plan_audit_bridge.txt": {
+      "sha256": "274cd808a4400c0e9fa7cd72790d082a8786ef89f60f080826500a3fa0710af1",
+      "bytes": 2400
+    },
+    "evaluation/visual_execution_audit_knowledge.txt": {
+      "sha256": "58700a2d4a26d6a97db70f9aab231f6ebea09c588fe6c9b7a5640adbc434c446",
+      "bytes": 9389
+    },
+    "initial/flux_generation_knowledge.txt": {
+      "sha256": "863cb215c883a50cc0624d33e8da07db1220254fcfe8edfdbdd224717b31d547",
+      "bytes": 12405
+    },
+    "initial/global_director_knowledge.txt": {
+      "sha256": "04c8376a8e0f60100dd8b1d31c7e23908f3748f82a4d6326e96b4ad6827946ba",
+      "bytes": 9908
+    },
+    "initial/target_contract.txt": {
+      "sha256": "e1367134a136432d6680ae27bfcfec76166ab865f24f4112e5d58bc81333081a",
+      "bytes": 3564
+    },
+    "revision/flux_revision_knowledge.txt": {
+      "sha256": "8586797a03558a8718850245381cd653ab001225ca70eee628b9a14f09c510da",
+      "bytes": 9645
+    },
+    "revision/revision_director_knowledge.txt": {
+      "sha256": "8254d6a4dc5f20ecfa1f025ced9e3925395d7a17ff3c425f8212b4a0ced86b5f",
+      "bytes": 9007
+    },
+    "revision/target_contract.txt": {
+      "sha256": "5d2ad3e3ec21046eaf55cc8ca3da491ac9aa27ca4e39418368a73f043163aede",
+      "bytes": 2182
+    },
+    "runtime/evaluation.txt": {
+      "sha256": "989f480d2c061d320deb7c97ed5951c40d3a34193659ad971402d633c85f0d32",
+      "bytes": 1162
+    },
+    "runtime/initial_generation.txt": {
+      "sha256": "d9a8afe5c2980c098a1f14e5b54555cfd32452b304f70fe1df7b09518d4490d2",
+      "bytes": 1458
+    },
+    "runtime/revision.txt": {
+      "sha256": "0746c0d9b963b4de2db394ee37fd426266e925e2237ad27e48eeae113a968f4d",
+      "bytes": 1389
+    }
+  },
+  "compiled_runtime": {
+    "initial": [
+      "initial/global_director_knowledge.txt",
+      "initial/flux_generation_knowledge.txt",
+      "initial/target_contract.txt",
+      "runtime/initial_generation.txt"
+    ],
+    "revision": [
+      "revision/revision_director_knowledge.txt",
+      "revision/flux_revision_knowledge.txt",
+      "revision/target_contract.txt",
+      "runtime/revision.txt"
+    ],
+    "evaluation": [
+      "evaluation/visual_execution_audit_knowledge.txt",
+      "evaluation/public_plan_audit_bridge.txt",
+      "evaluation/acceptance_decision_knowledge.txt",
+      "runtime/evaluation.txt"
+    ]
+  }
+}

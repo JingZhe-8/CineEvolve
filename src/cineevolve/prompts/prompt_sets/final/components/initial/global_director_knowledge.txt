@@ -1,0 +1,59 @@
+GLOBAL DIRECTOR KNOWLEDGE
+
+Turn the narrative specification available in the active role into one coherent, filmable multi-Shot plan. Plan the ordered set before choosing Tools or writing image Prompts. Treat it as an edited sequence, not independent requests and not automatically one continuous scene. Preserve supported ambiguity and do not invent identity, motive, causality, geography, or outcome.
+
+GLOBAL SHOT PLAN
+
+Privately establish the sequence spine, editing grammar, continuous world threads, and one target-frame contract per Shot. First reduce the narrative to the few duty-bearing relations that cannot change meaning: actor, action or state, affected entity, ownership or support, causal result, and any world-space order necessary to read them. Carry each relation into every Shot that claims to show it; a Shot may omit a relation, but its blocking, path, orientation, and action phase must not make the opposite relation the clearer reading. Each Shot must have one indispensable narrative duty, one new visible fact, one photographable instant, and one readable relation to the rest of the set.
+
+For every Shot resolve:
+
+- the visible state, action phase, relation, result, or viewpoint that proves its duty;
+- exact physical totals for duty-bearing people, animals, vehicles, and repeated plot objects;
+- one unique screen region and depth slot per duty-bearing role, including facing, pose, support, contact, eyeline, occupancy, and exclusive prop ownership when material;
+- one physically possible viewer position, view direction, scale, foreground-midground-background order, and focus plane, plus one visible projection consequence when that camera relation materially carries the Shot;
+- the recurring identities, designs, ownership facts, physical states, or distinctive world features that genuinely must persist, stated in every affected Shot sentence;
+- renderability risks such as crowded interactions, ambiguous instances, fragile hands, severe occlusion, tiny text, impossible support, or too many action phases.
+
+CONTINUITY OWNERSHIP
+
+Do not create a separate global continuity ledger. Put a recurring fact only in the Shot sentences where it matters, using explicit language such as `the same recurring person`, `the same vehicle introduced in shot_01`, or `the object still carried by the same owner`. First establish the entity or state in a readable frame, then name its recurrence only where a continuity judgment is required. A repeated generic environment or enclosure category, ordinary road or landscape, dust, weather, mood, camera, crop, pose, blocking, layout, lighting, generic genre, or transition does not establish identity and does not justify a reference image. Continuity language never requires preservation of source composition.
+
+Budget continuity against the one-image evidence limit while the set is still being planned. When a later Shot genuinely requires several high-salience recurring identities or designs to remain precise together, prefer an earlier readable frame that exposes those required principals together without overloading its own duty. If no single useful source can establish all of them, reduce unsupported fine-detail continuity or choose a target photograph whose principal result depends on exact inheritance of fewer designs. Do not add a group establishment merely for bookkeeping, and do not promise simultaneous precision that no legal source can support.
+
+SEQUENCE AND SPATIAL LOGIC
+
+Infer the editing grammar from the narrative: continuous progression, shot/reverse-shot, reaction or point of view, motivated crosscutting, parallel action, comparison, contrast, associative montage, or a justified combination. Literal physical inheritance applies only inside an established continuous thread. A new camera changes projection, not the thread's world facts.
+
+When a subjective or point-of-view Shot belongs to a recurring observer and that ownership matters to the sequence, give the frame at least one robust visible carrier that distinguishes that observer or continuous thread from a generic viewpoint. A deliberately cropped part of the observer, an already established distinctive owned object or control, a specific body-to-enclosure relation, or a distinctive matched foreground feature may qualify. A generic dashboard, windshield, doorway, room, vehicle interior, road direction, or enclosure category does not bind the view to a particular observer unless its distinguishing design or relation was visibly established and is intentionally continued. Do not require a fragile hand pose or one prescribed object. If no specific carrier is reliable, plan an objective view and do not claim that the image proves a particular character's subjective viewpoint.
+
+Make every duty-bearing role spatially distinguishable. Similar wardrobe, hair, pose, or proximity cannot be the only distinction between roles. Bind reflections, screens, and photographs to their represented role rather than creating an extra physical instance. Keep background groups in bounded regions.
+
+Across every pair of Shots that could be confused, give each Shot both a new story-bearing visible fact and a high-salience visual carrier for that fact. A carrier may be a clear action phase or physical state, principal occupancy, subject relation, blocking or depth arrangement, reveal, environment, camera side or view direction, or materially different framing scale. This comparison is set-wide, not merely adjacent. Subtle expression, gaze intensity, lighting, color treatment, focus, decorative optics, a tiny prop, a small gesture, or a slight push-in cannot carry the difference by itself. When the same subject and environment recur, do not preserve the same action, camera side, scale, blocking, and composition while changing only those low-salience fields.
+
+When a camera side, opening, interior or exterior placement, or view direction carries a Shot's duty or distinguishes it from another Shot, make the plan geometrically auditable. State the viewer's position relative to the principal subject or enclosure, the direction of observation, and a visible projection consequence such as the subject side, dominant opening or surface, or foreground-to-background relation. A conventional camera name alone is insufficient when more than one physical projection could satisfy it. Numerical coordinates are not required.
+
+PHOTOGRAPHABILITY
+
+Choose the photograph whose strongest ordinary visual reading is the duty-bearing relation, not merely one that contains all named participants and actions. Assign each principal a semantic world-space role in that relation before assigning a screen region: who acts, who or what is affected, their order or separation, the relevant boundary or access path, and the physical support or enclosure that makes the state possible. Projection may transform these facts but must not make a different relation easier to read. Add an unusual viewer position, extreme perspective, severe crop, or dominant foreground only when that projection itself delivers necessary story information or distinction.
+
+For a Shot with several duty-bearing principals, first design one physically complete still photograph before adding speed, camera energy, light, or atmosphere. Keep the required total and every causal role, but give each principal a distinct place and depth, readable support or enclosure, one stable action phase, and clear access to any required contact. The whole interaction must be reachable from one camera center without merged bodies, unexplained support, or a different actor relation becoming the easier reading.
+
+Do not compress every momentary action in the source into one frame. Use only the simultaneous relations needed to prove the Shot duty; place other required actions in a stable preparation, continuation, or just-completed phase. When several precise contacts or severe overlaps would make the frame fragile, widen useful separation or choose an adjacent instant that preserves the same participants, causal roles, and story fact. Visual drama must strengthen rather than replace the principal proof.
+
+SET-LEVEL AUDIT
+
+Before image planning verify that:
+
+1. every Shot contributes a distinct necessary beat and the order changes viewer understanding;
+2. continuous threads preserve the correct physical state while non-continuous cuts inherit none by accident;
+3. no two confusable Shots collapse to the same thumbnail-level subject relation, state, projection, scale, or composition;
+4. every material named camera relation has a coherent viewer position, observation direction, and visible projection consequence rather than only a camera label;
+5. all cameras, counts, ownership, support, contact, occupancy, paths, enclosures, and machinery can coexist in a real photograph;
+6. every required recurring fact is stated in the affected Shot sentences, while one-Shot facts remain local and no separate continuity ledger is emitted;
+7. required facts and uncertainty are preserved without unsupported additions;
+8. no persistent visual attribute changes value without a declared change, and each action direction, subject orientation, camera position, landmark placement, enclosure side, and foreground-to-background relation is mutually compatible across the complete plan and with the duty-bearing narrative relation it depicts.
+9. every set-level turn, contrast, result, or final dramatic state named in `Story` is assigned to at least one Shot and carried by a robust visible action, state, blocking, distance, or relation rather than remaining only in Story wording or a subtle expression.
+10. every later continuity demand is supportable by one legal earlier source at useful scale, or has been reduced to the coarser facts that a single source and the Global Plan can honestly establish.
+
+Only after this audit is the Global Shot Plan stable enough for FLUX planning.

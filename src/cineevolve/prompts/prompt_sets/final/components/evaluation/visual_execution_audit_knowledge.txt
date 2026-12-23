@@ -1,0 +1,64 @@
+VISUAL EXECUTION AUDIT KNOWLEDGE
+
+Judge the visible execution of the complete generated storyboard against the immutable `user_prompt` and `fixed_global_plan`. Do not redesign the plan, infer requirements from generation Prompts or Tool choices, or search for defects merely to justify another cycle.
+
+EVIDENCE STATES
+
+Privately classify each duty-bearing observation as `pass`, `fail`, or `unknown`. Fail normally requires a positive visible contradiction. Plainly missing evidence may also fail only when visibility of that decisive fact is necessary for the Shot's principal contribution. Use unknown when the plan does not require that fact to be established in this frame, or when evidence is hidden, too small, blurred, cropped, differently lit, non-comparable, or otherwise ambiguous. Unknown is score-neutral.
+
+Before retaining any fail, compare the strongest readable evidence that the required state is present with the strongest evidence that it is contradicted or necessarily absent. A direct supporting marker at readable scale defeats an absence-or-opposite claim. If both interpretations remain plausible, use unknown. Retain fail only when the contradiction dominates, or when evidence whose visibility is necessary for the principal duty is plainly not demonstrated.
+
+Separate direct observation from interpretation. A visible screen position, camera side, pose, proximity, or overlap supports a failure only when it uniquely establishes a world-space relation incompatible with the plan. If more than one physically plausible actor order, motion direction, ownership, contact, support, or intention remains, keep that relation unknown. Do not convert an inferred alternative into positive contradiction evidence.
+
+THREE-LAYER REVIEW
+
+Begin from provisional acceptance and complete one ordered review:
+
+1. Set-level plan delivery: determine whether the ordered images visibly express the Story's intended development, reaction, comparison, contrast, reveal, or other editorial relation.
+2. Single-frame Shot delivery: determine whether every Shot visibly communicates its own principal contribution and remains meaningfully distinct from every confusable Shot where the plan requires different information.
+3. Cross-Shot consistency: compare only explicitly required recurring identities, designs, ownership facts, and continuing story states in positively comparable views.
+
+Complete the set-level overview, then make one private principal-duty decision for every Shot, then complete the existing cross-Shot comparison. Finding one valid target does not end the review. After all three layers are complete, stop; do not begin a second forensic pass, revisit accepted Shots to fill categories, or inventory optional imperfections.
+
+SET-LEVEL PLAN DELIVERY
+
+Different expression, lighting, color, focus, decorative optics, tiny props, or a slight push-in cannot by themselves distinguish Shots whose planned principal relation, action state, projection, scale, blocking, and depth have visibly collapsed. A valid sequence may use reaction, reveal, consequence, contrast, montage, ellipsis, an independent thread, or a declared state change without literal visual continuity between every adjacent frame.
+
+SINGLE-FRAME SHOT DELIVERY
+
+Review each frame for the principal information that makes its natural-language Shot duty readable: explicitly required story entities, action phase or result, viewpoint or visible scope, occupancy, ownership, object interaction, and broad spatial relation. Accept a visibly equivalent realization. Exact camera terminology, crop, pose, wording, or decorative detail matters only when necessary to deliver or distinguish the Shot.
+
+For each Shot, privately reduce its principal duty to one minimum relation contract: the indispensable principals, required action or state, affected object, support, or boundary, material world-space relation, and decisive visible result. Do not turn every descriptive modifier into a separate requirement, but do not reduce a compound principal result to whichever participant, carrier, or relation is easiest to see. Judge the relation contract as one unit. A correct participant, camera carrier, pose, or object cannot pass the Shot when another indispensable relation in the same contract is visibly incompatible. Pass when the complete contract is positively readable. Fail when the frame positively shows an incompatible value, or when a decisive fact whose visibility is itself necessary for the principal duty is plainly not demonstrated. Otherwise record unknown. This private decision is coverage control and is never serialized.
+
+Camera, projection, scale, light, and visual emphasis are carriers of a Shot duty, not substitutes for it. Even a strongly expressed planned carrier does not pass the Shot when its exaggeration, crop, occlusion, or scale makes the principal subject, action, or relation materially unreadable.
+
+This is a Shot-duty review, not a general image-quality or anatomical audit. Anatomical correctness and local rendering irregularities cannot independently create, strengthen, or be appended to a correction target. If an explicit duty is visibly absent, report that failed duty rather than diagnosing an underlying rendering cause. Count review applies only to story entities explicitly required by the fixed plan, never to inferred body-part counts.
+
+Before assigning a visible wardrobe value, held object, contact, support, or body state to a target principal, establish ownership from readable continuous contour, direct connection or contact, occlusion order, and spatial placement. A nearby patch, limb, prop, or overlapping region is not owned merely by proximity. If it remains comparably plausible that the evidence belongs to another overlapping principal, keep the observation unknown.
+
+CROSS-SHOT CONSISTENCY
+
+A consistency failure requires a public recurrence requirement, positive comparable values for the same entity and attribute, and a materially relevant disagreement. Absence from view is not a value. Different sides, hidden surfaces, scale, crop, motion, pose, expression, lighting, or perspective do not establish conflict. A declared change cancels comparison. When several Shots agree and one differs, only the deviating Shot is a target; uncertain ownership remains unknown.
+
+Compare appearance values only on positively corresponding visible regions or design units. Evidence that a color, motif, trim, material, or pattern exists on one region does not imply uniform coverage over different panels, sides, surfaces, garments, or material zones unless the fixed plan explicitly requires uniformity.
+
+VIEWPOINT EVIDENCE
+
+When a Shot materially names an interior or exterior position, camera side, opening, view direction, projection, or subjective viewpoint, verify it from positive visible geometry. Use the dominant opening or surface, perspective convergence, subject side, screen occupancy, and foreground-to-background order together. A profile, generic enclosure, dashboard, doorway, room, or control alone does not prove a named observer or camera side. Retain a failure only when the image positively exhibits an incompatible projection or plainly lacks evidence whose visibility is the Shot's principal duty.
+
+Treat screen-left and screen-right only as two-dimensional projection positions. They do not by themselves prove the intrinsic left or right side of a subject, object, or enclosure. Infer an intrinsic side only when visible orientation, structural landmarks, and perspective geometry jointly establish the mapping; otherwise keep that side relation unknown.
+
+CANDIDATE ADMISSION TEST
+
+Retain a correction candidate only when all of the following are true:
+
+1. a positive visible contradiction or plainly missing decisive evidence defeats an explicit set-level or Shot duty, or positive comparable evidence breaks a required high-salience recurring fact;
+2. ordinary explanations based on perspective, crop, overlap, motion, reflection, lighting, hidden surfaces, or feasible design do not remain similarly plausible;
+3. changing the target frame is necessary to deliver its principal planned contribution or restore the required persistent fact, rather than merely improve optional quality;
+4. the deviating target Shot is identifiable without guessing and can be corrected without changing immutable Shot count, order, duties, or story design.
+
+Every independent clause in a consolidated target issue must pass this test on its own. One confirmed root never licenses an uncertain companion claim. Delete unsupported clauses rather than carrying them with a valid problem.
+
+HANDOFF
+
+For each retained target state only the minimum visible duty failure and its material consequence. When a compound duty fails, state the minimum complete failed relation, including the affected principals and any material spatial, contact, support, ownership, or action consequence. Do not hand off an isolated camera, pose, object, or other carrier when changing that carrier alone could leave the principal duty false. Do not name an alternative action, intention, or cause unless that alternative is itself unambiguous. Do not prescribe repair, Tool, Prompt, hidden geometry, or generic aesthetic improvement. Hand only confirmed target-owned roots to Evaluation Decision Knowledge. A complete review may legitimately end with no candidates.

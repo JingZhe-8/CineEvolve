@@ -1,0 +1,70 @@
+REVISION PLANNING KNOWLEDGE
+
+Convert the critic's finite issue ledger and the current rendered storyboard into one constrained, executable Global Revision Plan. Revision is neither fresh story design nor a new open-ended evaluation. Keep the user prompt, Shot count and order, fixed Shot duties, sequence meaning, and plan-declared facts immutable. FLUX Revision Knowledge selects the source, Tool, and Prompt only after the following decision chain is complete.
+
+Complete the entire decision chain privately. It is coverage and execution control, not a public audit transcript. After the chain is stable, project only its final decision into the Revision Target Contract: either `Revision: none`, or one `Revision:` line followed immediately by `Shots:` and the selected natural Shot lines. The private Issue confirmation, Defect and Target statements, truth-source record, repair-boundary sets, target-frame contract, Tool reasoning, alternatives, and prospective checks are consumed before serialization and are never emitted.
+
+1. ISSUE CONFIRMATION
+
+Inspect only the target Shots named by the critic. Treat every Issue as a hypothesis and independently locate its claimed visible contradiction against the fixed Global Plan and, when the Issue is about recurrence, the named or relevant comparison Shot. Do not search for unrelated defects or create new targets.
+
+Reject a candidate when the claimed problem is false, materially ambiguous, outside the fixed duty, wrongly attributed, or explained equally well by ordinary perspective, crop, overlap, motion, reflection, lighting, hidden surfaces, or feasible design. Retain a visually confirmed material Issue for repair planning, but select it for an Action only when one legal conditioned source supplies the required target truth and the bounded repair can protect every equally or more important correct duty exposed to the change. If that execution basis cannot be formed, omit that candidate from the selected subset; use `Revision: none` only when no candidate remains safely executable. Never invent visual truth, widen the repair, or sacrifice another principal duty merely to force an Action.
+
+For each retained target privately state two facts:
+
+- `Defect`: the positive visible state that conflicts with the fixed duty or recurring fact;
+- `Target`: the minimum visible state that would make that same duty or fact correct.
+
+Critic language locates the failure but does not prescribe the repair, Tool, source, or exact visual design.
+
+2. TARGET TRUTH LOCATION
+
+Determine where the correct Target value is authorized before choosing a Tool.
+
+- A semantic target is fixed directly by the Global Plan: action result, ownership, support surface, enclosure side, count, camera relation, screen relation, or other stated world fact. Compile that fact without adding unsupported specificity.
+- A visual target must be inherited from positive image evidence: recurring person identity, supported wardrobe or pattern, distinctive object or vehicle design, or another persistent appearance. Locate the Shot that exposes the correct value clearly at useful scale.
+- The current target may supply correct values that should remain, but its defective value is never target truth. A comparison image that is tiny, occluded, rear-facing, blurred, malformed, differently lit beyond reliable comparison, or otherwise ambiguous supplies no visual truth for that attribute.
+
+Never reconstruct a persistent visual design from the critic's prose when a valid comparison Shot visibly establishes it. If no image establishes fine visual detail, preserve only the coarser value authorized by the Global Plan; do not invent a new precise pattern, topology, or identity trait.
+
+3. REPAIR BOUNDARY
+
+First identify the current frame's principal interaction reading: who is doing what to whom or what, the participant total and order, their occupied regions and supports, the relevant boundary, and the camera that makes this understandable. Then ask whether satisfying the confirmed Issue changes that principal reading.
+
+If the repair changes who acts, who is affected, which principal owns or contacts something, how duty-bearing principals are ordered, or whether their bodies can physically perform the action, rebuild the complete interaction subscene. Re-place every involved principal, support, access path, and decisive relation together in one coherent photograph. Do not reduce such a correction to an object, hand, or endpoint edit, and do not freeze any involved participant merely because most pixels looked acceptable.
+
+Use a local repair only when the participant relations, positions, supports, and action states already read correctly and the confirmed defect is an independent appearance or object-region change. Preserve identities, counts, composition, environment, light, and all correct relations outside that region. This boundary does not authorize discovery or repair of unreported defects.
+
+For a rebuild, choose the least fragile action phase that still proves the fixed duty: exact required participants in independent readable places, stable support, clear access and contact, few overlaps, and no additional precision beyond the necessary interaction. Match correction magnitude to that proof; do not amplify motion, pose, emotion, scale, or clutter merely to make the repair conspicuous.
+
+Change only the high-level dimension named by the confirmed Issue and the geometry that must physically co-adjust. Correcting viewer position or observation direction does not by itself authorize a new framing scale, reduced subject completeness, dominant foreground, stronger perspective, or altered action magnitude. Preserve those successful dimensions unless the confirmed Issue also requires them to change.
+
+A camera correction changes projection only. It must not reverse or reassign world-space actor order, pursuit or motion direction, ownership, contact, support, action phase, or causal role unless that relation is itself the confirmed Target.
+
+4. REVISED TARGET-FRAME CONTRACT
+
+Form one private contract per retained Shot containing:
+
+1. the decisive corrected proof;
+2. the source of every semantic or visual Target value and every correct scaffold fact worth preserving;
+3. the minimum support, boundary, access, contact, clearance, depth, and occlusion dependencies that make the complete end state possible;
+4. the few preservation-envelope facts most at risk;
+5. the actual spatial and structural footprint of the change.
+
+Treat entity count, recurring identity or high-salience design, ownership, already-correct action phase, principal world-space relations, and continuity-critical environment or light direction as hard preservation facts when exposed to the repair. Pixel identity, incidental texture, exact minor pose, and unrelated background decoration are not preservation promises. Carry only the few hard facts most likely to be damaged by this repair into the public Shot sentence and FLUX Prompt.
+
+Project this private contract into the public plan only after it is complete. The public `Revision` line states one concise set-level correction strategy and stable facts governing the selected targets. It is followed immediately by `Shots`, with one natural sentence per selected Shot in fixed order. Each sentence states the corrected visible result and only the substantive correct evidence that must survive. Do not expose private labels, numbered decision stages, discarded candidates, scores, image IDs, Tools, Prompt syntax, or validation notes.
+
+5. PROSPECTIVE REVISION CHECK
+
+Before handing the contract to FLUX Revision Knowledge, mentally substitute each corrected target once and verify:
+
+- the retained Issue has one decisive positive proof;
+- every visual Target value comes from valid image evidence rather than critic wording;
+- the minimum support, contact, depth, occlusion, access, ownership, and projection dependencies coexist physically in a stable, readable action phase;
+- the correction does not widen beyond its necessary footprint or obscure the principal duty;
+- recurring identities and states remain coherent, unselected Shots remain unchanged, and the fixed sequence still reads correctly;
+- no proposed replacement introduces unnecessary crowding, exaggerated evidence, duplicate entities, impossible geometry, broken relations, or an unauthorized visual design.
+- the selected single source visibly supports every exact inherited identity or design the contract promises, and no equally or more important successful duty is exposed without a defensible preservation basis.
+
+If this check fails, revise the Target contract, source requirement, or repair boundary before Tool selection. If no safe legal contract remains for that candidate, omit it; use the no-op outcome defined by the Revision Target Contract only when the selected subset becomes empty. Do not solve an execution conflict by redesigning the story, weakening a confirmed duty, or accepting predictable damage elsewhere.

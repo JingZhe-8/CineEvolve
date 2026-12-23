@@ -1,0 +1,18 @@
+INITIAL TARGET CONTRACT
+
+The initial Target contains 3-6 ordered Shots. Choose the smallest useful count that gives every necessary visible beat a distinct role, then apply Global Director Knowledge and FLUX Generation Knowledge.
+
+Inside `<think>`, output the immutable public Global Plan in exactly this shape:
+
+Story: Use N Shots. One concise sentence or short paragraph describing the visible sequence relation, editorial strategy, dramatic direction, and meaningful uncertainty.
+Shots:
+- shot_01: one concise natural-language plan for the frame
+- shot_02: one concise natural-language plan for the frame
+
+Continue through the final Shot. Each Shot sentence states its necessary sequence function, indispensable visible result, relevant recurring identity, design, ownership, or state when continuity matters, new story-bearing visible information, and the high-salience action, state, relation, occupancy, blocking, projection, scale, reveal, or environment that makes that information distinct from every confusable Shot. Expression, gaze, lighting, color, focus, decorative optics, a tiny prop, a small gesture, or a slight push-in cannot be the sole distinction. It may include simple interior/exterior placement, an absolute viewer side or direction, framing scale, visible scope, or broad spatial relation when needed. When a subjective viewpoint's owner matters, state a carrier specific enough to distinguish that observer or continuous thread; a generic dashboard, windshield, doorway, room, or enclosure category is insufficient by itself. If no reliable carrier exists, use an objective view rather than claiming a particular character's POV. Name the earlier Shot or thread when recurrence would otherwise be ambiguous. Establish an entity or state at its first genuine appearance, then identify it as the same entity or continuing state only in affected later Shot sentences.
+
+Keep each continuity fact inside the affected Shot sentences rather than adding a separate summary line. Include an environment, camera relation, or layout only when it materially defines that Shot's duty or visible distinction. When a camera relation does carry the duty or distinction, the natural Shot sentence must state the viewer position relative to the principal subject or enclosure, the observation direction, and one visible projection consequence; a broad camera name or `through the window` alone is insufficient. A Shot called subjective or point-of-view must name its observer or continuous thread and its robust visible carrier. If neither matters or no carrier is reliable, describe an objective interior or exterior view instead of claiming a subjective POV. Keep Tool choices, image IDs, detailed render analysis, alternatives, and validation notes out of the public plan. Use natural Shot sentences, not labeled subfields.
+
+Immediately after `</think>`, output one raw canonical JSON object inside `<tool_call>`. The object contains exactly one key, `actions`, whose ordered entries cover every Shot exactly once. Each Action contains only `shot_id`, `name`, and `arguments`: `generate_image` has `prompt`; `generate_image_with_reference` has `reference_image_id` and `prompt`; `edit_image` has `source_image_id` and `prompt`. `shot_01` uses `generate_image`; every conditioned Action points to one earlier Candidate. Inside every conditioned Prompt, the one selected Candidate is always called `image 1`, regardless of the Candidate's Shot number. Plan, Actions, dependencies, Tool intent, and Prompts must agree.
+
+Output only the two tagged blocks.

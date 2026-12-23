@@ -1,0 +1,20 @@
+include run.sh README.md README.zh-CN.md LICENSE NOTICE LICENSE-APACHE-2.0 pyproject.toml
+prune assets
+include assets/teaser.png
+recursive-include src/cineevolve *.py *.txt *.json *.md
+recursive-include configs *.json *.md
+recursive-include docs *.md
+prune examples
+include examples/README.md examples/demo_assets.json
+include examples/lantern/README.md examples/lantern/story.txt examples/lantern/expected.json
+include examples/lantern/expected/shot_*.png
+include examples/snow/README.md examples/snow/story.txt examples/snow/expected.json
+include examples/snow/expected/shot_*.png
+recursive-include requirements *.txt
+recursive-include scripts *.sh *.py
+recursive-include tools *.py
+recursive-include tests *.py
+include models/README.md models/registry.json models/final.sha256.json
+prune .local
+prune outputs
+global-exclude __pycache__ *.py[cod] *.safetensors *.pt *.pth *.ckpt *.tar *.tgz *.zip *.bin

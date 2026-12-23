@@ -1,0 +1,28 @@
+{
+  "schema": "cineevolve-example-reference-v1",
+  "normalization": "compare_runs-v1-root-paths-service-urls-timing",
+  "source_integrity_passed": true,
+  "category_sha256": {
+    "config": "37e2cc3e38971ac446e785169587084fc20e83cad332e192cd420178e71dd4e2",
+    "protocols": "15e0bf58cf7dfb3c2e3b64700786a693fccfe58d1c1d30a18bdc32baa005e0e2",
+    "attempts": "20a4ac8383eed5cbb0bfa4a10d1507b36e3f1e2526cbdfd782b09247a6f45048",
+    "versions": "7ad370d7eb146798f729d9ca322d3794c852ccf57fb349755c385694a129562e",
+    "episode": "8f18a84217d2b6c0c4d180c3691267856b5f801c9204ab9824591a7895bbc790",
+    "result": "c9ae53de866f065b13f08de4c64260fc513bb8a3f0e5efb0054de9cfcbe0989d",
+    "images": "711e3b6a4cac0e39824d15d2798932232edd5647455297aa81c3f5160068a335",
+    "final_images": "9af5d8843bf926a39079e7550f5c499aa34403d6f26f20eb21b17f564ea2d9f4"
+  },
+  "pixel_sha256": {
+    "images": "3b32fda26a8d3fa6689ffbacab02f92d28428bced78ac185e0be3212e6834e3c",
+    "final_images": "349526684e3fbf971971934e9d7828ddceb724766ca20a53678c1f0db10c2f3d"
+  },
+  "counts": {
+    "attempts": 2,
+    "versions": 2,
+    "protocol_groups": 4,
+    "protocol_responses": 4,
+    "all_image_files": 11,
+    "final_images": 5
+  },
+  "reference_sha256": "5264ce70d2be4b519e8b8bfcc51fdb53581eaa951b025fc70e87063b923fc7d8"
+}

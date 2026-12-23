@@ -1,0 +1,33 @@
+{
+  "profile": "final",
+  "default_model": "cineevolve-final",
+  "served_model": "cineevolve-final",
+  "prompt_set": "final",
+  "controller": {
+    "max_cycles": 10,
+    "score_threshold": 5.0,
+    "director_max_tokens": 2048,
+    "revision_max_tokens": 1024,
+    "evaluator_max_tokens": 1024,
+    "base_seed": 0,
+    "protocol_retries": 0,
+    "infrastructure_retries": 1,
+    "require_score_improvement": true,
+    "retry_no_op_until_max_cycles": true,
+    "score_profile": "default"
+  },
+  "base_seed_note": "The Python controller defaults to 0. The CLI uses --seed directly (0 to 2147479999) or derives the base seed from --story-id and --seed-key. Pass only one of --seed and --seed-key.",
+  "policy": {
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "top_k": -1
+  },
+  "flux": {
+    "dtype": "bfloat16",
+    "width": 1280,
+    "height": 720,
+    "steps": 4,
+    "guidance_scale": 1.0
+  },
+  "config_role": "Documentation of CLI defaults; not loaded at runtime"
+}
